@@ -1,4 +1,3 @@
-
 "use client";
 import React, { useEffect, useState } from "react";
 
@@ -195,10 +194,12 @@ function ListsLocalStorageManager() {
 }
 
 // Show below the main ListsView component for now.
-export function ListsFeatureLocalStorage() {
+export default function ListsPage() {
   return (
     <div className="mt-6">
-      <h2 className="font-semibold text-lg mb-2">Manage Lists (Local Storage Demo)</h2>
+      <h2 className="font-semibold text-lg mb-2">
+        Manage Lists (Local Storage Demo)
+      </h2>
       <ListsLocalStorageManager />
     </div>
   );
