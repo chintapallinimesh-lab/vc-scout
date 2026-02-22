@@ -1,0 +1,72 @@
+[
+  {
+    "id": "co-1",
+    "name": "Nexus AI",
+    "website": "https://www.anthropic.com",
+    "category": "AI / ML",
+    "description": "Enterprise AI safety and research company building reliable AI systems."
+  },
+  {
+    "id": "co-2",
+    "name": "Flow Finance",
+    "website": "https://stripe.com",
+    "category": "Fintech",
+    "description": "Payments infrastructure for the internet. APIs for payments, billing, and banking."
+  },
+  {
+    "id": "co-3",
+    "name": "DataPipe",
+    "website": "https://www.snowflake.com",
+    "category": "Data / Infrastructure",
+    "description": "Cloud data platform for data warehousing, data lakes, and data engineering."
+  },
+  {
+    "id": "co-4",
+    "name": "SecureStack",
+    "website": "https://www.cloudflare.com",
+    "category": "Cybersecurity",
+    "description": "Web infrastructure and security: CDN, DDoS protection, zero-trust access."
+  },
+  {
+    "id": "co-5",
+    "name": "DevOps Labs",
+    "website": "https://www.hashicorp.com",
+    "category": "DevOps / Infrastructure",
+    "description": "Infrastructure as code: Terraform, Vault, Consul, Nomad for cloud operations."
+  },
+  {
+    "id": "co-6",
+    "name": "HealthBridge",
+    "website": "https://www.oscarhealth.com",
+    "category": "Healthtech",
+    "description": "Consumer-focused health insurance and care navigation."
+  },
+  {
+    "id": "co-7",
+    "name": "GreenScale",
+    "website": "https://www.watershed.com",
+    "category": "Climate / ESG",
+    "description": "Enterprise carbon accounting and climate reporting software."
+  },
+  {
+    "id": "co-8",
+    "name": "CodeStream",
+    "website": "https://github.com",
+    "category": "Developer Tools",
+    "description": "Code hosting, collaboration, and DevOps platform for developers."
+  },
+  {
+    "id": "co-9",
+    "name": "RetailOS",
+    "website": "https://www.shopify.com",
+    "category": "E-commerce",
+    "description": "Commerce platform for online stores, retail POS, and marketplaces."
+  },
+  {
+    "id": "co-10",
+    "name": "WorkSync",
+    "website": "https://www.notion.so",
+    "category": "Productivity",
+    "description": "All-in-one workspace for docs, wikis, projects, and collaboration."
+  }
+]
