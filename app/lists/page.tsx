@@ -1,16 +1,4 @@
-import { ListsView } from "@/components/lists-view";
 
-export default function ListsPage() {
-  return (
-    <div className="flex flex-col gap-6 p-6">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Lists</h1>
-        <p className="text-muted-foreground text-sm">Create lists, add companies, and export as CSV or JSON.</p>
-      </div>
-      <ListsView />
-    </div>
-  );
-}
 "use client";
 import React, { useEffect, useState } from "react";
 
